@@ -1,65 +1,6 @@
-html_content = """
-<!DOCTYPE html>
-<html lang="ro">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eduard Răducan - Electronist și Dezvoltator</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #121212;
-            color: #e0e0e0;
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-        }
-        header {
-            background-color: #1f1f1f;
-            padding: 20px 10px;
-            text-align: center;
-        }
-        header h1 {
-            color: #76c7c0; /* Mint green for a modern accent */
-            font-size: 2.5em;
-        }
-        header p {
-            color: #e0e0e0;
-            font-size: 1.2em;
-        }
-        section {
-            margin: 20px;
-            padding: 15px;
-            background-color: #1c1c1c;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        }
-        section h2 {
-            color: #ffb74d; /* Amber for section titles */
-            border-bottom: 2px solid #76c7c0;
-            padding-bottom: 5px;
-        }
-        section p, li {
-            color: #e0e0e0;
-        }
-        ul {
-            padding-left: 20px;
-        }
-        footer {
-            text-align: center;
-            background-color: #1f1f1f;
-            color: #aaa;
-            padding: 10px 0;
-            margin-top: 20px;
-        }
-        footer a {
-            color: #76c7c0;
-            text-decoration: none;
-        }
-        footer a:hover {
-            text-decoration: underline;
-        }
-    </style>
+# Eduard-Raducan
+
+  
 </head>
 <body>
 
@@ -102,16 +43,6 @@ html_content = """
 </section>
 
 <footer>
-    <p>© 2024 Eduard Răducan. Toate drepturile rezervate. | <a href="#">Contact</a></p>
-</footer>
+    <p>© 2024 Eduard Răducan. Toate drepturile rezervate. 
 
-</body>
-</html>
-"""
 
-# Save the HTML file
-file_path = "/mnt/data/Eduard_Raducan_Webpage.html"
-with open(file_path, "w", encoding="utf-8") as file:
-    file.write(html_content)
-
-file_path
